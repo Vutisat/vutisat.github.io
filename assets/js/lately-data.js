@@ -2,7 +2,7 @@
    The last four films (Letterboxd) and books (Goodreads) Pob rated, and the last three
    games he played (Steam). Don't edit by hand. */
 window.LATELY = {
- "updated": "2026-11-17",
+ "updated": "2026-11-27",
  "films": [
   {
    "title": "Wild Horse Nine",
@@ -81,12 +81,12 @@ window.LATELY = {
  ],
  "games": [
   {
-   "title": "Ultra Street Fighter IV",
-   "hours": "16.8",
-   "last": "Oct 18",
-   "url": "https://store.steampowered.com/app/45760/",
+   "title": "Tick Tock: A Tale for Two",
+   "hours": "2.9",
+   "last": "Nov 27",
+   "url": "https://store.steampowered.com/app/790740/",
    "cover": "assets/img/lately/game-1.jpg",
-   "v": "30e5a21e"
+   "v": "0e075af3"
   },
   {
    "title": "Dune: Imperium",
@@ -95,14 +95,6 @@ window.LATELY = {
    "url": "https://store.steampowered.com/app/1689500/",
    "cover": "assets/img/lately/game-2.jpg",
    "v": "db30fa90"
-  },
-  {
-   "title": "Wingspan",
-   "hours": "3.5",
-   "last": "Sep 27",
-   "url": "https://store.steampowered.com/app/1054490/",
-   "cover": "assets/img/lately/game-3.jpg",
-   "v": "3d463246"
   }
  ]
 };
