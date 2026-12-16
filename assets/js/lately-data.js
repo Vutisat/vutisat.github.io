@@ -2,7 +2,7 @@
    The last four films (Letterboxd) and books (Goodreads) Pob rated, and the last three
    games he played (Steam). Don't edit by hand. */
 window.LATELY = {
- "updated": "2026-11-27",
+ "updated": "2026-12-16",
  "films": [
   {
    "title": "Wild Horse Nine",
@@ -49,7 +49,7 @@ window.LATELY = {
    "reviewed": false,
    "url": "https://www.goodreads.com/review/show/9095330259",
    "cover": "assets/img/lately/book-1.jpg",
-   "v": "32908c2d"
+   "v": "2a35e1b1"
   },
   {
    "title": "The Glass Hotel",
