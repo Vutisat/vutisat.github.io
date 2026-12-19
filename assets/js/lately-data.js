@@ -2,7 +2,7 @@
    The last four films (Letterboxd) and books (Goodreads) Pob rated, and the last three
    games he played (Steam). Don't edit by hand. */
 window.LATELY = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "films": [
   {
    "title": "Wild Horse Nine",
@@ -58,7 +58,7 @@ window.LATELY = {
    "reviewed": false,
    "url": "https://www.goodreads.com/review/show/8983387421",
    "cover": "assets/img/lately/book-2.jpg",
-   "v": "f8b87932"
+   "v": "903c0db7"
   },
   {
    "title": "Sea of Tranquility",
