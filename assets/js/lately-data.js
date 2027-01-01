@@ -2,7 +2,7 @@
    The last four films (Letterboxd) and books (Goodreads) Pob rated, and the last three
    games he played (Steam). Don't edit by hand. */
 window.LATELY = {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "films": [
   {
    "title": "Wild Horse Nine",
@@ -83,7 +83,7 @@ window.LATELY = {
   {
    "title": "Tick Tock: A Tale for Two",
    "hours": "2.9",
-   "last": "Nov 27",
+   "last": "Nov 27, 2026",
    "url": "https://store.steampowered.com/app/790740/",
    "cover": "assets/img/lately/game-1.jpg",
    "v": "0e075af3"
@@ -91,7 +91,7 @@ window.LATELY = {
   {
    "title": "Dune: Imperium",
    "hours": "94",
-   "last": "Sep 27",
+   "last": "Sep 27, 2026",
    "url": "https://store.steampowered.com/app/1689500/",
    "cover": "assets/img/lately/game-2.jpg",
    "v": "db30fa90"
